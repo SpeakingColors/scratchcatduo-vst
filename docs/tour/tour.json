@@ -329,7 +329,7 @@
     {
      "n": 41,
      "name": "Tempo",
-     "tip": "Speed of this deck. Up is faster. The range buttons set how far it goes. Double-click resets.",
+     "tip": "Speed of this deck, like a CDJ or turntable: up is slower, down is faster. The range buttons set how far it goes. Double-click resets.",
      "kind": "button",
      "sec": "Window",
      "fresh": true
@@ -897,7 +897,7 @@
     {
      "n": 41,
      "name": "Tempo",
-     "tip": "Speed of this deck. Up is faster. The range buttons set how far it goes. Double-click resets.",
+     "tip": "Speed of this deck, like a CDJ or turntable: up is slower, down is faster. The range buttons set how far it goes. Double-click resets.",
      "kind": "button",
      "sec": "Window",
      "fresh": false
@@ -1112,139 +1112,139 @@
     },
     {
      "n": 88,
-     "name": "Deck A",
-     "tip": "Which signal goes through the three effects.",
+     "name": "CHAIN MIX",
+     "tip": "Scales the dry/wet of all three effects at once. Double-click resets.",
      "kind": "button",
-     "sec": "FX chainDeck ADeck BA + BMaster",
+     "sec": "Window",
      "fresh": true
     },
     {
      "n": 89,
-     "name": "Deck B",
+     "name": "Deck A",
      "tip": "Which signal goes through the three effects.",
      "kind": "button",
-     "sec": "FX chainDeck ADeck BA + BMaster",
+     "sec": "Window",
      "fresh": true
     },
     {
      "n": 90,
-     "name": "Which signal goes through the three effe",
+     "name": "Deck B",
      "tip": "Which signal goes through the three effects.",
      "kind": "button",
-     "sec": "FX chainDeck ADeck BA + BMaster",
+     "sec": "Window",
      "fresh": true
     },
     {
      "n": 91,
+     "name": "Which signal goes through the three effe",
+     "tip": "Which signal goes through the three effects.",
+     "kind": "button",
+     "sec": "Window",
+     "fresh": true
+    },
+    {
+     "n": 92,
      "name": "Master",
      "tip": "Which signal goes through the three effects.",
      "kind": "button",
-     "sec": "FX chainDeck ADeck BA + BMaster",
-     "fresh": true
-    },
-    {
-     "n": 92,
-     "name": "What this slot does",
-     "tip": "What this slot does.",
-     "kind": "button",
-     "sec": "FX chainDeck ADeck BA + BMaster",
+     "sec": "Window",
      "fresh": true
     },
     {
      "n": 93,
-     "name": "Turn this effect slot on or off",
-     "tip": "Turn this effect slot on or off.",
-     "kind": "button",
-     "sec": "FX chainDeck ADeck BA + BMaster",
-     "fresh": true
-    },
-    {
-     "n": 94,
-     "name": "Amount",
-     "tip": "Filter: sweep. Echo: delay length. Reverb: size. Flanger: depth. Crush: amount. Double-click resets.",
-     "kind": "button",
-     "sec": "FX chainDeck ADeck BA + BMaster",
-     "fresh": true
-    },
-    {
-     "n": 95,
-     "name": "DRY/WET",
-     "tip": "How much of the effect is mixed in. Double-click resets.",
-     "kind": "button",
-     "sec": "FX chainDeck ADeck BA + BMaster",
-     "fresh": true
-    },
-    {
-     "n": 92,
      "name": "What this slot does",
      "tip": "What this slot does.",
      "kind": "button",
-     "sec": "FX chainDeck ADeck BA + BMaster",
-     "fresh": false
-    },
-    {
-     "n": 93,
-     "name": "Turn this effect slot on or off",
-     "tip": "Turn this effect slot on or off.",
-     "kind": "button",
-     "sec": "FX chainDeck ADeck BA + BMaster",
-     "fresh": false
+     "sec": "Window",
+     "fresh": true
     },
     {
      "n": 94,
-     "name": "Amount",
-     "tip": "Filter: sweep. Echo: delay length. Reverb: size. Flanger: depth. Crush: amount. Double-click resets.",
+     "name": "Turn this effect slot on or off",
+     "tip": "Turn this effect slot on or off.",
      "kind": "button",
-     "sec": "FX chainDeck ADeck BA + BMaster",
-     "fresh": false
+     "sec": "Window",
+     "fresh": true
     },
     {
      "n": 95,
+     "name": "Amount",
+     "tip": "Filter: sweep. Echo: delay length. Reverb: size. Flanger: depth. Crush: amount. Double-click resets.",
+     "kind": "button",
+     "sec": "Window",
+     "fresh": true
+    },
+    {
+     "n": 96,
      "name": "DRY/WET",
      "tip": "How much of the effect is mixed in. Double-click resets.",
      "kind": "button",
-     "sec": "FX chainDeck ADeck BA + BMaster",
-     "fresh": false
+     "sec": "Window",
+     "fresh": true
     },
     {
-     "n": 92,
+     "n": 93,
      "name": "What this slot does",
      "tip": "What this slot does.",
      "kind": "button",
-     "sec": "FX chainDeck ADeck BA + BMaster",
-     "fresh": false
-    },
-    {
-     "n": 93,
-     "name": "Turn this effect slot on or off",
-     "tip": "Turn this effect slot on or off.",
-     "kind": "button",
-     "sec": "FX chainDeck ADeck BA + BMaster",
+     "sec": "Window",
      "fresh": false
     },
     {
      "n": 94,
-     "name": "Amount",
-     "tip": "Filter: sweep. Echo: delay length. Reverb: size. Flanger: depth. Crush: amount. Double-click resets.",
+     "name": "Turn this effect slot on or off",
+     "tip": "Turn this effect slot on or off.",
      "kind": "button",
-     "sec": "FX chainDeck ADeck BA + BMaster",
+     "sec": "Window",
      "fresh": false
     },
     {
      "n": 95,
-     "name": "DRY/WET",
-     "tip": "How much of the effect is mixed in. Double-click resets.",
+     "name": "Amount",
+     "tip": "Filter: sweep. Echo: delay length. Reverb: size. Flanger: depth. Crush: amount. Double-click resets.",
      "kind": "button",
-     "sec": "FX chainDeck ADeck BA + BMaster",
+     "sec": "Window",
      "fresh": false
     },
     {
      "n": 96,
-     "name": "CHAIN MIX",
-     "tip": "Scales the dry/wet of all three effects at once. Double-click resets.",
+     "name": "DRY/WET",
+     "tip": "How much of the effect is mixed in. Double-click resets.",
      "kind": "button",
-     "sec": "FX chainDeck ADeck BA + BMaster",
-     "fresh": true
+     "sec": "Window",
+     "fresh": false
+    },
+    {
+     "n": 93,
+     "name": "What this slot does",
+     "tip": "What this slot does.",
+     "kind": "button",
+     "sec": "Window",
+     "fresh": false
+    },
+    {
+     "n": 94,
+     "name": "Turn this effect slot on or off",
+     "tip": "Turn this effect slot on or off.",
+     "kind": "button",
+     "sec": "Window",
+     "fresh": false
+    },
+    {
+     "n": 95,
+     "name": "Amount",
+     "tip": "Filter: sweep. Echo: delay length. Reverb: size. Flanger: depth. Crush: amount. Double-click resets.",
+     "kind": "button",
+     "sec": "Window",
+     "fresh": false
+    },
+    {
+     "n": 96,
+     "name": "DRY/WET",
+     "tip": "How much of the effect is mixed in. Double-click resets.",
+     "kind": "button",
+     "sec": "Window",
+     "fresh": false
     },
     {
      "n": 97,
@@ -1272,14 +1272,6 @@
     },
     {
      "n": 100,
-     "name": "Window 100 %",
-     "tip": "Window size. Drag any edge or corner of the plugin to resize it; the shape stays the same. Double-click here for 100 %.",
-     "kind": "button",
-     "sec": "Window",
-     "fresh": true
-    },
-    {
-     "n": 101,
      "name": "Resize",
      "tip": "Drag to resize the window. Every edge and corner works, and the shape stays the same.",
      "kind": "button",
@@ -1287,7 +1279,7 @@
      "fresh": true
     },
     {
-     "n": 101,
+     "n": 100,
      "name": "Resize",
      "tip": "Drag to resize the window. Every edge and corner works, and the shape stays the same.",
      "kind": "button",
@@ -1295,7 +1287,7 @@
      "fresh": false
     },
     {
-     "n": 101,
+     "n": 100,
      "name": "Resize",
      "tip": "Drag to resize the window. Every edge and corner works, and the shape stays the same.",
      "kind": "button",
@@ -1303,7 +1295,7 @@
      "fresh": false
     },
     {
-     "n": 101,
+     "n": 100,
      "name": "Resize",
      "tip": "Drag to resize the window. Every edge and corner works, and the shape stays the same.",
      "kind": "button",
@@ -1311,7 +1303,7 @@
      "fresh": false
     },
     {
-     "n": 101,
+     "n": 100,
      "name": "Resize",
      "tip": "Drag to resize the window. Every edge and corner works, and the shape stays the same.",
      "kind": "button",
@@ -1319,7 +1311,7 @@
      "fresh": false
     },
     {
-     "n": 101,
+     "n": 100,
      "name": "Resize",
      "tip": "Drag to resize the window. Every edge and corner works, and the shape stays the same.",
      "kind": "button",
@@ -1327,7 +1319,7 @@
      "fresh": false
     },
     {
-     "n": 101,
+     "n": 100,
      "name": "Resize",
      "tip": "Drag to resize the window. Every edge and corner works, and the shape stays the same.",
      "kind": "button",
@@ -1335,7 +1327,7 @@
      "fresh": false
     },
     {
-     "n": 101,
+     "n": 100,
      "name": "Resize",
      "tip": "Drag to resize the window. Every edge and corner works, and the shape stays the same.",
      "kind": "button",

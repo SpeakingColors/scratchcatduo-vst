@@ -1,5 +1,6 @@
 // Scratch Cat Duo: look and small widgets for the editor. Colours and shapes follow the approved mockup (docs/mockup/scratchcatduo.html).
 #pragma once
+#include "S87Ui.h"
 #include <juce_gui_basics/juce_gui_basics.h>
 #include <catui/CatLookAndFeel.h>
 #include <functional>
@@ -11,8 +12,8 @@ inline const Colour kInk(0xfff4f5f7), kDim(0xffa9adb8), kGround(0xff0b0b0d), kPa
                     kField(0xff0b0c0f), kBtn(0xff35373e), kAccent(0xff4fd1c5), kOrange(0xffff8a3d), kDisp(0xff05070a), kYellow(0xffffd100), kGreen(0xff7bd87b), kPink(0xffff1383), kViolet(0xffa43dff);
 inline Colour deckCol(int d) { return d == 0 ? kOrange : kAccent; }
 inline Colour padColour(int i) { static const Colour c[8] = { Colour(0xfff28ba8), Colour(0xfff2d060), Colour(0xff4fd1c5), Colour(0xffb69cf0), Colour(0xffff9000), Colour(0xff7bd87b), Colour(0xff6fa8ff), Colour(0xffff5c5c) }; return c[((i % 8) + 8) % 8]; }
-inline juce::Font f(float h, bool bold = false) { return juce::Font(juce::FontOptions(h, bold ? juce::Font::bold : juce::Font::plain)); }
-inline juce::Font mono(float h) { return juce::Font(juce::FontOptions(juce::Font::getDefaultMonospacedFontName(), h, juce::Font::plain)); }
+inline juce::Font f(float h, bool bold = false) { return s87::words(h, bold); }
+inline juce::Font mono(float h) { return s87::numbers(h); }
 inline juce::Font caps(float h, float kern = 0.12f) { auto x = f(h, true); x.setExtraKerningFactor(kern); return x; }
 
 class DuoLAF : public catui::CatLookAndFeel
@@ -188,9 +189,7 @@ public:
         auto bar = [&](float x, float w, float v)
         {
             g.setColour(kDisp); g.fillRect(x, 0.f, w, (float) getHeight());
-            const float db = 20.f * std::log10(std::max(1e-5f, v)); const float y = yFor(db);
-            g.setColour(col); g.fillRect(x, y, w, (float) getHeight() - y);
-            if (db > -3.f) { g.setColour(Colour(0xffff4060)); g.fillRect(x, y, w, std::max(0.f, yFor(-3.f) - y)); }
+            const float db = 20.f * std::log10(std::max(1e-5f, v)); s87::levelBar(g, { x, 0.f, w, (float) getHeight() }, db, botDb, topDb);
         };
         if (twin) { bar(0.f, barW, v1); bar(barW + 2.f, barW, v2); } else bar(0.f, barW, v1);
         if (scale)

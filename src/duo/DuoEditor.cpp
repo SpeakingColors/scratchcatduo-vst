@@ -1,4 +1,5 @@
 // Scratch Cat Duo editor. A port of the approved mockup (docs/mockup/scratchcatduo.html), laid out on its 2200 x 1790 design and scaled with the window.
+#include "BrandHead.h"
 #include "DuoEditor.h"
 #include "DuoUi.h"
 #include "DuoWaves.h"
@@ -12,7 +13,7 @@ using namespace duoui::ui;
 
 namespace
 {
-constexpr int kBaseW = 2200, kBaseH = 1790, kCheek = 30, kContentW = kBaseW - 2 * kCheek, kMinW = 800, kMaxW = 3200;
+constexpr int kBaseW = 2200, kBaseH = 1757, kCheek = 30, kContentW = kBaseW - 2 * kCheek, kMinW = 800, kMaxW = 3200;
 constexpr double kDefaultScale = 0.75;
 int defaultWidth()
 {
@@ -669,7 +670,7 @@ struct DuoEditor::Impl : public juce::Component, public juce::DragAndDropContain
     void paint(juce::Graphics& g) override
     {
         g.fillAll(kGround);
-        catui::drawCatHead(g, { 36.f, 20.f, 46.f, 40.f }, Colour(0xfff4f5f7));
+        drawBrandHead(g, { 32.f, 13.f, 52.f, 52.f });
         g.setColour(kInk); g.setFont(caps(30.f, 0.08f)); g.drawText("SCRATCH CAT DUO", 90, 8, 340, 44, juce::Justification::centredLeft);
         g.setColour(Colour(0xffe0a020)); g.setFont(caps(13.f, 0.3f)); g.drawText("STUDIO 87", 92, 46, 200, 18, juce::Justification::centredLeft);
         panel(g, { 44, 75, 2112, 306 }, kPanel);
@@ -682,7 +683,6 @@ struct DuoEditor::Impl : public juce::Component, public juce::DragAndDropContain
         g.setColour(kDim); g.setFont(caps(13.f, 0.22f)); g.drawText("MIXER", R(943, 404, 314, 14), juce::Justification::centred);
         panel(g, { 44, 1154, 1028, 208 }, kPanel); panel(g, { 1082, 1154, 1074, 208 }, kPanel); panel(g, { 44, 1372, 2112, 373 }, kPanel);
         for (int k = 0; k < 3; ++k) panel(g, { 1082 + (int) std::lround((13 + k * 320) * 1074.0 / 974.0), 1206, (int) std::lround(308 * 1074.0 / 974.0), 122 }, kPanel2);
-        g.setColour(kDim); g.setFont(caps(12.f, 0.14f)); g.drawText("STUDIO 87  " + dot() + "  SCRATCH CAT DUO V" + juce::String(JucePlugin_VersionString), R(44, 1762, 800, 18), juce::Justification::centredLeft);
     }
 };
 
